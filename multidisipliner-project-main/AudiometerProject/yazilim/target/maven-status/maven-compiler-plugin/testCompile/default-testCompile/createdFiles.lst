@@ -1,0 +1,10 @@
+audiometer\AudiometerTests$StateTransitionTests.class
+audiometer\AudiometerTests$BulkProcessingTests.class
+audiometer\AudiometerTests$ThresholdTests.class
+audiometer\AudiometerTests.class
+audiometer\AudiometerTests$ParsingTests.class
+audiometer\AudiometerTests$ClampingTests.class
+audiometer\AudiometerTests$FrequencyTests.class
+audiometer\AudiometerTests$IntensitySteppingTests.class
+audiometer\AudiometerTests$AudiogramTests.class
+audiometer\AudiometerTests$AnalyticsTests.class

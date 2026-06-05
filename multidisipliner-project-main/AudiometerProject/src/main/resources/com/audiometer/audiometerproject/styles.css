@@ -1,0 +1,313 @@
+/* ============================================
+   Audiometer Test System — Clinical Medical Theme
+   4th & 5th Reference Design Hybrid
+   ============================================ */
+
+/* --- Root --- */
+.root {
+    -fx-background-color: #eef1f5;
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* --- Header Bar --- */
+.header-bar {
+    -fx-background-color: linear-gradient(to right, #1b2a4a, #243b5e);
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 6, 0, 0, 3);
+}
+
+.header-title {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+}
+
+.header-status {
+    -fx-text-fill: #8fa4c9;
+    -fx-font-size: 12px;
+    -fx-font-style: italic;
+}
+
+/* --- Audiogram Panel --- */
+.audiogram-panel {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 8;
+    -fx-border-color: #d5dbe3;
+    -fx-border-radius: 8;
+    -fx-border-width: 1;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.06), 6, 0, 0, 2);
+}
+
+/* --- Control Panel --- */
+.control-panel {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 8;
+    -fx-border-color: #d5dbe3;
+    -fx-border-radius: 8;
+    -fx-border-width: 1;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.06), 6, 0, 0, 2);
+}
+
+.control-section {
+    -fx-padding: 14 16 14 16;
+    -fx-border-color: transparent transparent #e8ecf1 transparent;
+    -fx-border-width: 0 0 1 0;
+}
+
+.section-label {
+    -fx-text-fill: #5a6a80;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-letter-spacing: 0.5;
+}
+
+/* --- Right Ear Buttons --- */
+.right-ear-active {
+    -fx-background-color: #d63031;
+    -fx-text-fill: white;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+    -fx-alignment: center;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(214,48,49,0.3), 4, 0, 0, 1);
+}
+.right-ear-active:hover {
+    -fx-background-color: #c0392b;
+}
+
+.right-ear-inactive {
+    -fx-background-color: #f9fafb;
+    -fx-text-fill: #d63031;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+    -fx-alignment: center;
+    -fx-border-color: #d63031;
+    -fx-border-radius: 6;
+    -fx-border-width: 1.5;
+    -fx-cursor: hand;
+}
+.right-ear-inactive:hover {
+    -fx-background-color: #fde8e8;
+}
+
+/* --- Left Ear Buttons --- */
+.left-ear-active {
+    -fx-background-color: #0984e3;
+    -fx-text-fill: white;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+    -fx-alignment: center;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(9,132,227,0.3), 4, 0, 0, 1);
+}
+.left-ear-active:hover {
+    -fx-background-color: #0773c5;
+}
+
+.left-ear-inactive {
+    -fx-background-color: #f9fafb;
+    -fx-text-fill: #0984e3;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+    -fx-alignment: center;
+    -fx-border-color: #0984e3;
+    -fx-border-radius: 6;
+    -fx-border-width: 1.5;
+    -fx-cursor: hand;
+}
+.left-ear-inactive:hover {
+    -fx-background-color: #e4f0fb;
+}
+
+/* --- Play Tone Button --- */
+.play-btn {
+    -fx-background-color: #0984e3;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(9,132,227,0.25), 3, 0, 0, 1);
+}
+.play-btn:hover {
+    -fx-background-color: #0773c5;
+}
+.play-btn:pressed {
+    -fx-background-color: #0560a3;
+    -fx-effect: none;
+}
+
+/* --- Heard Button --- */
+.heard-btn {
+    -fx-background-color: #00b894;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,184,148,0.3), 3, 0, 0, 1);
+}
+.heard-btn:hover {
+    -fx-background-color: #00a381;
+}
+.heard-btn:pressed {
+    -fx-background-color: #008d6e;
+    -fx-effect: none;
+}
+
+/* --- No Response Button --- */
+.no-response-btn {
+    -fx-background-color: #e17055;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(225,112,85,0.3), 3, 0, 0, 1);
+}
+.no-response-btn:hover {
+    -fx-background-color: #d35e47;
+}
+.no-response-btn:pressed {
+    -fx-background-color: #c14a33;
+    -fx-effect: none;
+}
+
+/* --- Auto Test Button --- */
+.auto-test-btn {
+    -fx-background-color: #6366f1;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(99,102,241,0.3), 3, 0, 0, 1);
+}
+.auto-test-btn:hover {
+    -fx-background-color: #4f46e5;
+}
+.auto-test-btn:pressed {
+    -fx-background-color: #4338ca;
+    -fx-effect: none;
+}
+.auto-test-btn:disabled {
+    -fx-background-color: #a5b4fc;
+    -fx-text-fill: #e0e7ff;
+    -fx-effect: none;
+    -fx-cursor: default;
+}
+
+/* --- Clear Button --- */
+.clear-btn {
+    -fx-background-color: transparent;
+    -fx-text-fill: #94a3b8;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+    -fx-border-color: #cbd5e1;
+    -fx-border-radius: 6;
+    -fx-border-width: 1;
+    -fx-cursor: hand;
+}
+.clear-btn:hover {
+    -fx-background-color: #fef2f2;
+    -fx-text-fill: #dc2626;
+    -fx-border-color: #dc2626;
+}
+
+/* --- Save Log Button --- */
+.save-log-btn {
+    -fx-background-color: #334155;
+    -fx-text-fill: #e2e8f0;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+}
+.save-log-btn:hover {
+    -fx-background-color: #1e293b;
+    -fx-text-fill: #ffffff;
+}
+.save-log-btn:pressed {
+    -fx-background-color: #0f172a;
+}
+
+/* --- Log Panel --- */
+.log-panel-container {
+    -fx-background-color: #1e293b;
+    -fx-background-radius: 8;
+    -fx-border-color: #334155;
+    -fx-border-radius: 8;
+    -fx-border-width: 1;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 4, 0, 0, 2);
+}
+
+.log-header {
+    -fx-background-color: #334155;
+    -fx-background-radius: 8 8 0 0;
+}
+
+.log-header-label {
+    -fx-text-fill: #94a3b8;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+
+.log-area {
+    -fx-control-inner-background: #1e293b;
+    -fx-text-fill: #cbd5e1;
+    -fx-font-family: "Consolas", "Courier New", monospace;
+    -fx-font-size: 12px;
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+    -fx-highlight-fill: #475569;
+    -fx-highlight-text-fill: #f1f5f9;
+}
+
+.log-area .scroll-pane {
+    -fx-background-color: transparent;
+}
+
+.log-area .scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
+
+.log-area .content {
+    -fx-background-color: transparent;
+}
+
+/* --- ScrollBar styling for log area --- */
+.log-area .scroll-bar:vertical {
+    -fx-background-color: #1e293b;
+    -fx-pref-width: 8;
+}
+
+.log-area .scroll-bar:vertical .thumb {
+    -fx-background-color: #475569;
+    -fx-background-radius: 4;
+}
+
+.log-area .scroll-bar:vertical .thumb:hover {
+    -fx-background-color: #64748b;
+}
+
+.log-area .scroll-bar:vertical .track {
+    -fx-background-color: transparent;
+}
+
+.log-area .scroll-bar:vertical .increment-button,
+.log-area .scroll-bar:vertical .decrement-button {
+    -fx-background-color: transparent;
+    -fx-pref-height: 0;
+}
+
+.log-area .scroll-bar:vertical .increment-arrow,
+.log-area .scroll-bar:vertical .decrement-arrow {
+    -fx-shape: "";
+    -fx-padding: 0;
+}
